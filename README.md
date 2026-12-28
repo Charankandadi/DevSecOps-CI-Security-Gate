@@ -1,6 +1,6 @@
 # DevSecOps CI Security Gate
 
-![DevSecOps Security Gate](https://github.com/Charankandadi/DevSecOps-CI-Security-Gate/actions/workflows/security-gate.yml/badge.svg)
+![DevSecOps Security Gate](https://github.com/Charankandadi/DevSecOps-CI-Security-Gate/actions/workflows/security-gate.yml/badge.svg?branch=main)
 
 A reusable **GitHub Actions** workflow that shifts security left by running automated checks on every push and pull request:
 
