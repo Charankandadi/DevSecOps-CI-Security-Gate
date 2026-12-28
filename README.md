@@ -1,5 +1,7 @@
 # DevSecOps CI Security Gate
 
+![DevSecOps Security Gate](https://github.com/Charankandadi/DevSecOps-CI-Security-Gate/actions/workflows/security-gate.yml/badge.svg)
+
 A reusable **GitHub Actions** workflow that shifts security left by running automated checks on every push and pull request:
 
 - **Secret Scanning (Gitleaks):** Blocks accidentally committed API keys, tokens, and credentials.
